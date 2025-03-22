@@ -6,9 +6,14 @@ Cisco Meraki 24p multilayer switch 10/100/1000 -  $2000 each, 6 required per sit
 Cisco Business 220 series CBS220-24P-4G switch for edges. - $544 each with 10 required at both locations.
 	*Mac filtering needs to be defined on the interface
 
-FortiGate 100F firewall SD-WAN compatible - $2010 each, with 1 required at each location
+FortiGate 100F Router firewall SD-WAN compatible - $2010 each, 3 per location, 1 at the WAN interface, one at the DMZ interface and one at the internal LAN interface.
+ 	*This product will be able to handle alot of our security concerns in regards to traffic control: 
+ 	 	*Only allowing necessary ports through the DMZ,
+ 	 	*restricting DMZ servers from intiating outbound connections to the internal network
+ 	 	*Use IPS and web filtering to block attacks
+ 	 	*Enable logging of suspicious activity
 
-Fortigate 40F firewall for DMZ at the wireless access point - $368, one protecting all the servers, and one facing the internet. 3 in each location, 
+Fortigate 60F firewall for as a wireless access point - $517, one at each location
 
 Cat6 bulk 1000ft 1 at each location $532
 
