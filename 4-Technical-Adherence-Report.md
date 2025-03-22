@@ -1,6 +1,6 @@
 # **Hardware**
 Cisco Meraki 24p multilayer switch 10/100/1000 -  $2000 each, 6 required per site
- 	*IGMP snooping is on by default. 
+ *IGMP snooping is on by default. 
 	*Use routing protocol OSPF to ensure dynamic traffic flow.
 
 Cisco Business 220 series CBS220-24P-4G switch for edges. - $544 each with 10 required at both locations.
